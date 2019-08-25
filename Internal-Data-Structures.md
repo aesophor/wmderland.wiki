@@ -1,6 +1,3 @@
-## Internal Data Structures
-Please note that **"Clients"** are the windows that are managed by our WM.
-
 In Wmderland, clients are represented as the leaves of a tree, while the internal nodes tell the split direction of its children. The root node always exists with the client tree (it WON'T and MUSTN'T be deleted). The clients are arranged (tiled) recursively.
 
 The following illustration shows how Wmderland stores its clients, where R is the root node, V means its children must be tiled vertically, H means its children must be tiled horizontally.
